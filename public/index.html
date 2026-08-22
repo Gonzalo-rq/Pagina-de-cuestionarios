@@ -20,8 +20,16 @@
         <!-- Formulario principal -->
         <form id="petForm" novalidate>
 
-            <!-- Selector de número de mascotas -->
+            <!-- Información General -->
             <section class="pet-count-section">
+                <div class="field-group" style="margin-bottom: 24px;">
+                    <label class="field-group__label" style="color: var(--text-primary); font-size: 1.1rem; font-weight: 600; text-transform: none; letter-spacing: normal;" for="nombreDueno">
+                        Nombre del dueño <span class="required" style="color: var(--accent-pink);">*</span>
+                    </label>
+                    <input type="text" id="nombreDueno" name="nombreDueno" 
+                           placeholder="Nombre completo del dueño" required>
+                </div>
+
                 <label class="pet-count-section__label" for="petCount">
                     ¿Cuántas mascotas tienes?
                     <span>Selecciona un número para generar los formularios</span>

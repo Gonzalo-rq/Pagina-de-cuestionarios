@@ -18,6 +18,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // ---- Eventos ----
     petCountSelect.addEventListener('change', handlePetCountChange);
     petForm.addEventListener('submit', handleFormSubmit);
+    
+    const nombreDuenoInput = document.getElementById('nombreDueno');
+    if (nombreDuenoInput) {
+        nombreDuenoInput.addEventListener('change', () => clearFieldError(nombreDuenoInput));
+        nombreDuenoInput.addEventListener('input', () => clearFieldError(nombreDuenoInput));
+    }
 
     /**
      * Maneja el cambio en el número de mascotas
@@ -104,15 +110,6 @@ document.addEventListener('DOMContentLoaded', () => {
                         <input type="text" id="edad-${index}" name="edad-${index}" 
                                placeholder="Ej: 3 años, 6 meses..." required>
                     </div>
-                </div>
-
-                <!-- Nombre del dueño -->
-                <div class="field-group">
-                    <label class="field-group__label" for="dueno-${index}">
-                        Nombre del dueño <span class="required">*</span>
-                    </label>
-                    <input type="text" id="dueno-${index}" name="dueno-${index}" 
-                           placeholder="Nombre completo del dueño" required>
                 </div>
             </div>
         `;
@@ -226,13 +223,21 @@ document.addEventListener('DOMContentLoaded', () => {
     function validateForm() {
         let isValid = true;
 
+        // Validar nombre del dueño general
+        const ownerEl = document.getElementById('nombreDueno');
+        if (!ownerEl || !ownerEl.value || ownerEl.value.trim() === '') {
+            markFieldError(ownerEl);
+            isValid = false;
+        } else {
+            clearFieldError(ownerEl);
+        }
+
         for (let i = 1; i <= currentPetCount; i++) {
             const fields = [
                 { id: `tipo-${i}`, type: 'select' },
                 { id: `raza-${i}`, type: 'select' },
                 { id: `nombre-${i}`, type: 'input' },
-                { id: `edad-${i}`, type: 'input' },
-                { id: `dueno-${i}`, type: 'input' }
+                { id: `edad-${i}`, type: 'input' }
             ];
 
             fields.forEach(field => {
@@ -287,6 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
      */
     function collectFormData() {
         const mascotas = [];
+        const nombreDuenoGeneral = document.getElementById('nombreDueno').value.trim();
 
         for (let i = 1; i <= currentPetCount; i++) {
             mascotas.push({
@@ -294,12 +300,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 tipo: capitalize(document.getElementById(`tipo-${i}`).value),
                 raza: document.getElementById(`raza-${i}`).value,
                 nombre: document.getElementById(`nombre-${i}`).value.trim(),
-                edad: document.getElementById(`edad-${i}`).value.trim(),
-                nombre_dueno: document.getElementById(`dueno-${i}`).value.trim()
+                edad: document.getElementById(`edad-${i}`).value.trim()
             });
         }
 
         return {
+            nombre_dueno: nombreDuenoGeneral,
             numero_mascotas: currentPetCount,
             mascotas: mascotas
         };
