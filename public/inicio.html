@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de inicio - Cuestionarios">
+    <title>🏠 Inicio - Sistema de Cuestionarios</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .menu-container {
+            display: grid;
+            gap: 20px;
+            margin-top: 32px;
+            animation: fadeInUp 0.5s var(--transition-normal) both;
+        }
+
+        .menu-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: all var(--transition-normal);
+            box-shadow: var(--shadow-card);
+        }
+
+        .menu-card:hover {
+            border-color: var(--accent-cyan);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .menu-card.disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            pointer-events: none;
+            filter: grayscale(100%);
+        }
+
+        .menu-icon {
+            font-size: 2.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-md);
+        }
+
+        .menu-content h2 {
+            font-size: 1.3rem;
+            margin-bottom: 4px;
+            color: white;
+        }
+
+        .menu-content p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <span class="header__icon">📋</span>
+            <h1 class="header__title">Cuestionarios</h1>
+            <p class="header__subtitle">Selecciona el cuestionario que deseas completar</p>
+        </header>
+
+        <section class="menu-container">
+            <!-- Cuestionario Funcional -->
+            <a href="index.html" class="menu-card">
+                <div class="menu-icon">🐾</div>
+                <div class="menu-content">
+                    <h2>Mascotas</h2>
+                    <p>Registra la información de tus compañeros peludos, emplumados o escamosos.</p>
+                </div>
+            </a>
+
+            <!-- Cuestionarios en Desarrollo -->
+            <a href="#" class="menu-card disabled">
+                <div class="menu-icon">🍏</div>
+                <div class="menu-content">
+                    <h2>Hábitos Alimenticios</h2>
+                    <p>Próximamente: Cuestionario sobre rutinas y preferencias de comida.</p>
+                </div>
+            </a>
+
+            <a href="#" class="menu-card disabled">
+                <div class="menu-icon">✈️</div>
+                <div class="menu-content">
+                    <h2>Experiencia de Viajes</h2>
+                    <p>Próximamente: Cuestionario sobre destinos y planificación de vacaciones.</p>
+                </div>
+            </a>
+            
+            <a href="#" class="menu-card disabled">
+                <div class="menu-icon">💻</div>
+                <div class="menu-content">
+                    <h2>Tecnología y Gadgets</h2>
+                    <p>Próximamente: Cuestionario sobre el uso de dispositivos electrónicos diarios.</p>
+                </div>
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Sistema de Cuestionarios © 2026</p>
+        </footer>
+    </div>
+
+</body>
+</html>

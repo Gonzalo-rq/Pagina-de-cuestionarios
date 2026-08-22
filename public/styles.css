@@ -82,6 +82,40 @@ body::before {
     padding: 40px 20px 60px;
 }
 
+/* ---- Botones de navegación superiores ---- */
+.btn-nav {
+    position: absolute;
+    top: 20px;
+    background: var(--bg-card);
+    color: var(--text-primary);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    font-size: 0.95rem;
+    transition: all var(--transition-fast);
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-nav:hover {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.2);
+    transform: translateY(-2px);
+    color: white;
+}
+
+.btn-credits {
+    right: 20px;
+}
+
+.btn-home {
+    left: 20px;
+}
+
 /* ---- Header ---- */
 .header {
     text-align: center;
