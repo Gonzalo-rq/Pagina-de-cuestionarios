@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cuestionario interactivo para registrar información sobre tus mascotas.">
+    <title>🐾 Cuestionario de Mascotas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <span class="header__icon">🐾</span>
+            <h1 class="header__title">Cuestionario de Mascotas</h1>
+            <p class="header__subtitle">Registra la información de tus compañeros peludos, emplumados o escamosos</p>
+        </header>
+
+        <!-- Formulario principal -->
+        <form id="petForm" novalidate>
+
+            <!-- Selector de número de mascotas -->
+            <section class="pet-count-section">
+                <label class="pet-count-section__label" for="petCount">
+                    ¿Cuántas mascotas tienes?
+                    <span>Selecciona un número para generar los formularios</span>
+                </label>
+                <select id="petCount" name="petCount" required>
+                    <option value="" disabled selected>— Selecciona una cantidad —</option>
+                    <option value="1">1 mascota</option>
+                    <option value="2">2 mascotas</option>
+                    <option value="3">3 mascotas</option>
+                    <option value="4">4 mascotas</option>
+                    <option value="5">5 mascotas</option>
+                </select>
+            </section>
+
+            <!-- Contenedor de tarjetas de mascotas (generado dinámicamente) -->
+            <div id="petsContainer" class="pets-container"></div>
+
+            <!-- Botón de envío (oculto hasta que se seleccione cantidad) -->
+            <div id="submitSection" class="submit-section" style="display: none;">
+                <button type="submit" id="btnSubmit" class="btn-submit">
+                    📤 Enviar Respuestas
+                </button>
+            </div>
+
+        </form>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Cuestionario de Mascotas © 2026 — Los datos se almacenan de forma segura en el servidor.</p>
+        </footer>
+    </div>
+
+    <!-- Toast de notificación -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Scripts -->
+    <script src="razas.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

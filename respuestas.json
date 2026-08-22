@@ -1,0 +1,74 @@
+[
+  {
+    "numero_mascotas": 1,
+    "mascotas": [
+      {
+        "numero": 1,
+        "tipo": "Perro",
+        "raza": "Husky Siberiano",
+        "nombre": "Doky",
+        "edad": "6 meses",
+        "nombre_dueno": "Juan"
+      }
+    ],
+    "fecha_registro": "2026-08-11T02:38:54.829Z"
+  },
+  {
+    "numero_mascotas": 2,
+    "mascotas": [
+      {
+        "numero": 1,
+        "tipo": "Perro",
+        "raza": "Beagle",
+        "nombre": "Ringo",
+        "edad": "6 años",
+        "nombre_dueno": "Diego"
+      },
+      {
+        "numero": 2,
+        "tipo": "Gato",
+        "raza": "Bengalí",
+        "nombre": "Ringo II",
+        "edad": "8 meses",
+        "nombre_dueno": "Diego"
+      }
+    ],
+    "fecha_registro": "2026-08-11T02:40:27.421Z"
+  },
+  {
+    "numero_mascotas": 2,
+    "mascotas": [
+      {
+        "numero": 1,
+        "tipo": "Gato",
+        "raza": "Maine Coon",
+        "nombre": "Luna",
+        "edad": "3 años",
+        "nombre_dueno": "Jorge"
+      },
+      {
+        "numero": 2,
+        "tipo": "Perro",
+        "raza": "Husky Siberiano",
+        "nombre": "Max",
+        "edad": "6 meses",
+        "nombre_dueno": "Jorge"
+      }
+    ],
+    "fecha_registro": "2026-08-22T21:39:47.408Z"
+  },
+  {
+    "nombre_dueno": "Gonzalo",
+    "numero_mascotas": 1,
+    "mascotas": [
+      {
+        "numero": 1,
+        "tipo": "Perro",
+        "raza": "Labrador",
+        "nombre": "Chester",
+        "edad": "5 AÑOS"
+      }
+    ],
+    "fecha_registro": "2026-08-22T21:43:00.291Z"
+  }
+]
