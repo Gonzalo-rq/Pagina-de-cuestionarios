@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Créditos del Cuestionario de Mascotas">
+    <title>ℹ️ Créditos - Cuestionario de Mascotas</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .credits-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            padding: 40px;
+            box-shadow: var(--shadow-card);
+            animation: fadeInUp 0.5s var(--transition-normal) both;
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .credits-avatar {
+            font-size: 4rem;
+            margin-bottom: 16px;
+        }
+
+        .credits-info {
+            margin: 24px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .credits-info p {
+            font-size: 1.1rem;
+        }
+
+        .credits-info strong {
+            color: var(--accent-cyan);
+            font-weight: 600;
+        }
+
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 24px;
+            flex-wrap: wrap;
+        }
+
+        .tech-badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 6px 12px;
+            border-radius: var(--radius-md);
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .btn-back {
+            display: inline-block;
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-fast);
+            font-weight: 500;
+        }
+
+        .btn-back:hover {
+            border-color: var(--accent-violet);
+            box-shadow: 0 0 15px rgba(139, 92, 246, 0.2);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="header__title">Créditos del Proyecto</h1>
+            <p class="header__subtitle">Conoce al creador detrás del Cuestionario de Mascotas</p>
+        </header>
+
+        <section class="credits-card">
+            <div class="credits-avatar">👨‍💻</div>
+            
+            <div class="credits-info">
+                <p><strong>Creador:</strong> Gonzalo Ramos</p>
+                <p><strong>Correo:</strong> <a href="mailto:gonzaloramosquijandria@gmail.com" style="color: var(--text-primary); text-decoration: underline; text-decoration-color: var(--accent-cyan);">gonzaloramosquijandria@gmail.com</a></p>
+                <p><strong>Versión:</strong> 1.0.0</p>
+                <p><strong>Propósito:</strong> Proyecto de Programación I</p>
+            </div>
+
+            <h3 style="margin-top: 32px; color: var(--text-secondary); font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">Tecnologías Utilizadas</h3>
+            <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3 (Glassmorphism)</span>
+                <span class="tech-badge">JavaScript (Vanilla)</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">Express</span>
+            </div>
+        </section>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="btn-back">⬅️ Volver al Cuestionario</a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Cuestionario de Mascotas © 2026 — Desarrollado por Gonzalo Ramos.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
